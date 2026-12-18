@@ -1,0 +1,59 @@
+# PitchJury demo voiceover. One section per "## " heading (the timestamp and label are not spoken).
+# Edit the lines to match your own run (scores, names, quotes), then run:
+#   node scripts/generate-voiceover.mjs
+# Lines starting with # are ignored.
+
+## 0:00 Cold open
+You’ve built your first deck. You’ve rewritten it ten times. Your friends say it’s great.
+But you won’t know what an investor actually thinks until Wednesday — after the rejection email.
+
+## 0:12 What it is, and who it’s for
+This is PitchJury: an AI agent panel that reviews your deck before the real room does.
+And it’s free for every founder. No account, no credit card. It runs on an open-weight model on a free tier, so nobody pays for credits. If you can open a browser, you can use it.
+
+## 0:25 The test deck
+This is Veritas AI, a fictional legal-tech startup raising a three-million-dollar seed round. We wrote this deck ourselves and hid mistakes in it on purpose.
+Let’s see who catches them.
+
+## 0:35 Human checkpoint 1: brief the panel
+Before anything runs, you’re in charge. Checkpoint one: you brief the panel. You choose who sits on it, and you tell them what to stress-test.
+I’m asking: is our market sizing credible? Nothing goes to the AI until I approve.
+
+## 0:48 Twelve independent reviewers
+Twelve reviewers read the deck independently. A YC partner. An angel who used to be an operator. A devil’s advocate. A market-sizing specialist.
+Each one has their own lens, and none of them sees what the others wrote.
+
+## 1:00 Human checkpoint 2: you review the findings
+Then the agent stops. Checkpoint two: before any verdict is written, you review what the panel found.
+For every reviewer’s sharpest objection, you accept it, dispute it with a rebuttal, or mark it as already addressed. You decide what counts.
+
+## 1:13 The traps get caught
+And they caught the traps. Marcus, a YC partner: five thousand customers at two hundred dollars a month is twelve million a year — not the one-billion SOM on the slide.
+Sarah: a thousand paying customers can’t add up to five hundred K in ARR at these prices. David spotted that the go-to-market slide and the ask disagree. A hundred paid customers, or a thousand?
+
+## 1:30 You push back
+Now I push back. Nina says our 94.3% accuracy claim is unproven. I dispute it: the solution slide states the benchmark.
+
+## 1:38 Critical thinking, not flattery
+The panel checks my rebuttal against the deck, and rules against me. The objection stands: quoting a benchmark isn’t the same as showing how you measured it.
+It doesn’t just tell founders what they want to hear. When the deck backs you up, it drops the objection. When it doesn’t, it says so.
+
+## 1:50 The verdict, in numbers
+The verdict: 3.2 out of 10. “Market too small or unclear” — flagged by all twelve. Financial inconsistencies — eleven of twelve. Approval likelihood: fifteen percent.
+And the panel is aligned, which is the worst kind of consensus to have against you. Strategic verdict: revise before pitching.
+
+## 2:05 The defence room
+Then you fight back. The defence room opens on the point you disputed.
+I tell them we ran a blind test on twelve hundred contracts. Nina still isn’t convinced. Aisha wants the error rates. James asks how much the three graders agreed with each other.
+Those are the questions you’d rather hear on Sunday than on Wednesday.
+
+## 2:25 Not just for finished decks
+And you don’t need a finished deck. Every reviewer tells you what would change their mind — that’s your to-do list.
+Still at the idea stage? Paste a paragraph instead of a deck, and find out which assumption to test first, before you build anything.
+
+## 2:40 Accessible, and you stay in control
+No paid credits. No sign-up. A free sample report for anyone who just wants to look. And a human checkpoint at both ends: the AI advises, you decide.
+
+## 2:50 Close
+Every first-time founder has a deck they think is ready. PitchJury is what you use on Sunday.
+Your panel is ready. Upload your deck now.

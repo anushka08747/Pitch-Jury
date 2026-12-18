@@ -1,0 +1,176 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design system: claymorphism. Soft lavender surfaces, puffy rounded cards with a
+   dual outer shadow (cool shadow bottom-right, white highlight top-left) plus a
+   subtle inner highlight, and an indigo→violet→teal accent gradient.
+   All colors MUST be HSL. */
+
+@layer base {
+  :root {
+    --radius: 1.25rem;
+    --background: 232 60% 96%;
+    --foreground: 232 38% 14%;
+    --card: 232 70% 98.5%;
+    --card-foreground: 232 38% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 232 38% 14%;
+    --primary: 243 78% 66%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 232 55% 93%;
+    --secondary-foreground: 232 38% 18%;
+    --muted: 232 45% 93%;
+    --muted-foreground: 232 14% 44%;
+    --accent: 232 60% 94%;
+    --accent-strong: 262 70% 58%;
+    --good: 152 62% 33%;
+    --warn: 30 90% 42%;
+    --bad: 0 68% 50%;
+    --accent-foreground: 232 38% 14%;
+    --destructive: 0 72% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 232 40% 89%;
+    --input: 232 40% 89%;
+    --ring: 243 78% 66%;
+    --success: 152 55% 42%;
+    --warning: 32 92% 55%;
+    --info: 199 80% 52%;
+    --chart-1: 243 78% 66%;
+    --chart-2: 178 48% 42%;
+    --chart-3: 268 70% 70%;
+    --chart-4: 32 92% 60%;
+    --chart-5: 340 75% 65%;
+    --sidebar-background: 232 60% 97%;
+    --sidebar-foreground: 232 38% 14%;
+    --sidebar-primary: 243 78% 66%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 232 55% 93%;
+    --sidebar-accent-foreground: 232 38% 14%;
+    --sidebar-border: 232 40% 89%;
+    --sidebar-ring: 243 78% 66%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(243 78% 68%) 0%, hsl(262 72% 70%) 100%);
+    --gradient-text: linear-gradient(90deg, hsl(243 70% 62%) 0%, hsl(222 55% 52%) 45%, hsl(178 45% 40%) 100%);
+    --gradient-background: radial-gradient(1200px 600px at 85% -10%, hsl(262 80% 92% / 0.9), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, hsl(178 60% 90% / 0.7), transparent 60%);
+
+    --shadow-clay: 12px 14px 32px hsl(235 45% 55% / 0.16), -10px -10px 26px hsl(0 0% 100% / 0.9),
+      inset -4px -5px 10px hsl(235 40% 60% / 0.07), inset 4px 4px 8px hsl(0 0% 100% / 0.95);
+    --shadow-clay-sm: 6px 8px 18px hsl(235 45% 55% / 0.14), -6px -6px 14px hsl(0 0% 100% / 0.9),
+      inset -2px -3px 6px hsl(235 40% 60% / 0.06), inset 2px 2px 5px hsl(0 0% 100% / 0.95);
+    --shadow-clay-inset: inset 5px 6px 12px hsl(235 40% 60% / 0.14), inset -5px -5px 12px hsl(0 0% 100% / 0.9);
+    --shadow-clay-btn: 0 10px 22px hsl(243 78% 60% / 0.35), inset 0 -4px 8px hsl(250 60% 35% / 0.22),
+      inset 0 4px 8px hsl(0 0% 100% / 0.35);
+    --shadow-card: var(--shadow-clay-sm);
+    --shadow-hover: var(--shadow-clay);
+  }
+
+  .dark {
+    --background: 233 30% 11%;
+    --foreground: 232 40% 94%;
+    --card: 233 28% 15%;
+    --card-foreground: 232 40% 94%;
+    --popover: 233 28% 15%;
+    --popover-foreground: 232 40% 94%;
+    --primary: 245 85% 72%;
+    --primary-foreground: 233 30% 10%;
+    --secondary: 233 25% 20%;
+    --secondary-foreground: 232 40% 94%;
+    --muted: 233 25% 19%;
+    --muted-foreground: 232 15% 66%;
+    --accent: 233 25% 21%;
+    --accent-strong: 262 85% 76%;
+    --good: 145 60% 62%;
+    --warn: 40 92% 62%;
+    --bad: 0 85% 70%;
+    --accent-foreground: 232 40% 94%;
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 233 22% 24%;
+    --input: 233 22% 24%;
+    --ring: 245 85% 72%;
+    --chart-1: 245 85% 72%;
+    --chart-2: 178 50% 50%;
+    --chart-3: 268 70% 74%;
+    --chart-4: 32 92% 62%;
+    --chart-5: 340 75% 68%;
+    --sidebar-background: 233 28% 14%;
+    --sidebar-foreground: 232 40% 94%;
+    --sidebar-primary: 245 85% 72%;
+    --sidebar-primary-foreground: 233 30% 10%;
+    --sidebar-accent: 233 25% 20%;
+    --sidebar-accent-foreground: 232 40% 94%;
+    --sidebar-border: 233 22% 24%;
+    --sidebar-ring: 245 85% 72%;
+
+    --gradient-text: linear-gradient(90deg, hsl(245 90% 78%) 0%, hsl(222 80% 74%) 45%, hsl(178 55% 60%) 100%);
+    --gradient-background: radial-gradient(1200px 600px at 85% -10%, hsl(262 60% 30% / 0.35), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, hsl(178 50% 25% / 0.25), transparent 60%);
+
+    --shadow-clay: 12px 14px 30px hsl(235 40% 3% / 0.55), -8px -8px 22px hsl(233 30% 24% / 0.45),
+      inset -4px -5px 10px hsl(235 40% 3% / 0.3), inset 4px 4px 8px hsl(233 30% 30% / 0.35);
+    --shadow-clay-sm: 6px 8px 16px hsl(235 40% 3% / 0.5), -5px -5px 12px hsl(233 30% 24% / 0.4),
+      inset -2px -3px 6px hsl(235 40% 3% / 0.25), inset 2px 2px 5px hsl(233 30% 30% / 0.3);
+    --shadow-clay-inset: inset 5px 6px 12px hsl(235 40% 3% / 0.5), inset -4px -4px 10px hsl(233 30% 26% / 0.4);
+    --shadow-clay-btn: 0 10px 22px hsl(245 85% 50% / 0.35), inset 0 -4px 8px hsl(250 60% 25% / 0.35),
+      inset 0 4px 8px hsl(0 0% 100% / 0.25);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border font-sans;
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image: var(--gradient-background);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  /* Puffy clay surface: use for cards and panels. */
+  .clay {
+    @apply bg-card rounded-3xl border border-white/70 shadow-clay dark:border-white/5;
+  }
+  .clay-sm {
+    @apply bg-card rounded-2xl border border-white/70 shadow-clay-sm dark:border-white/5;
+  }
+  /* Pressed-in well: inputs, tracks, image wells. */
+  .clay-inset {
+    @apply rounded-2xl bg-muted shadow-clay-inset;
+  }
+  .clay-pill {
+    @apply inline-flex items-center gap-2 rounded-full bg-card px-4 py-1.5 text-sm shadow-clay-sm border border-white/70 dark:border-white/5;
+  }
+  .text-gradient {
+    background-image: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  /* Tall full-body persona art (name banner baked into the top ~10%): crop to head and shoulders. */
+  .avatar-portrait {
+    object-fit: cover;
+    object-position: 50% 22%;
+  }
+}

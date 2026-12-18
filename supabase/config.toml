@@ -1,0 +1,9 @@
+project_id = "gpoheuvdauvwzzsxizcp"
+
+# The app has no login and calls these with the publishable key, which is not
+# a JWT, so the gateway's JWT check must be off for them.
+[functions.ai-action]
+verify_jwt = false
+
+[functions.extract-pdf]
+verify_jwt = false
