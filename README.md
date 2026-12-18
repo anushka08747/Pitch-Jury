@@ -156,7 +156,9 @@ The arithmetic mistakes between slides were caught only after we added a rule te
 
 ## Architecture
 
-**Frontend.** React 18 + TypeScript, Vite (rolldown), Tailwind with shadcn/Radix components (claymorphism theme, light and dark), React Router v7. PDFs are extracted in the browser with `pdfjs-dist`, with a `tesseract.js` OCR fallback for scanned decks.
+**Frontend.** React 18 + TypeScript, Vite (rolldown), Tailwind with shadcn/Radix components (claymorphism theme, light and dark), React Router v7. PDF text is extracted server-side by the `extract-pdf` Edge Function (`pdfjs-dist` in Deno); scanned decks without a text layer can be pasted as text.
+
+For the full picture, with flow diagrams of the pipeline, both human checkpoints, the model proxy and the data model, see [architecture.md](architecture.md).
 
 **Backend.** Supabase Postgres stores sessions. Two Supabase Edge Functions:
 
@@ -229,3 +231,7 @@ supabase/
 public/sample/airbnb-report.json # saved run behind "View a sample report"
 scripts/                         # persona-image and voiceover generators
 ```
+
+## License
+
+[MIT](LICENSE)
