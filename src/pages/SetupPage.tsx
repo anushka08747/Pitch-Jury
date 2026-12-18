@@ -40,7 +40,7 @@ export default function SetupPage() {
 
     try {
       const result = await extractTextFromPdf(selectedFile, (p, msg) => {
-        setExtractProgress(Math.round(p * 100));
+        setExtractProgress(Math.min(100, Math.max(0, Math.round(p))));
         setExtractStatus(msg);
       });
       if (result.error) {

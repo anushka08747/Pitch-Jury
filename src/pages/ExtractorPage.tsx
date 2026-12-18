@@ -38,7 +38,7 @@ export default function ExtractorPage() {
 
     try {
       const extractionResult = await extractTextFromPdf(file, (p, msg) => {
-        setProgress(Math.round(p * 100));
+        setProgress(Math.min(100, Math.max(0, Math.round(p))));
         setStatusMessage(msg);
       });
 
